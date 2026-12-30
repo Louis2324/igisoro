@@ -53,7 +53,7 @@ vector<Pos> getPlayerPath(int player) {
 
 
 int findPosition(const vector<Pos>& path , Pos selected) {
-    for(int i = 0 ; i < path.size() ; i++) {
+    for(size_t i = 0 ; i < path.size() ; i++) {
         if(path[i] == selected) return i;
     }
     return -1;
