@@ -133,16 +133,26 @@ g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o main
 
 ## 6. Project Structure
 
-```text
 igisoro/
 │
+├── include/
+│   ├── board.h
+│   ├── player.h
+│   └── movement.h
+│
 ├── src/
-│   └── main.cpp
+│   ├── main.cpp
+│   ├── board.cpp
+│   ├── player.cpp
+│   └── movement.cpp
+│
+├── tests/
 │
 ├── docs/
 │   └── game-rules.md
 │
 ├── .gitignore
+├── Makefile
 └── README.md
 ```
 
