@@ -14,14 +14,8 @@ bool isPlayer2Row(int row) {
 
 // Check whether a position belongs to a player
 bool ownsPosition(int player, Pos selected) {
-    if (player == 1) {
-        return isPlayer1Row(selected.first);
-    }
-
-    if (player == 2) {
-        return isPlayer2Row(selected.first);
-    }
-
+    if (player == 1) return isPlayer1Row(selected.first);
+    if (player == 2) return isPlayer2Row(selected.first);
     return false;
 }
 
@@ -35,4 +29,10 @@ bool isPlayersTurn(int currentPlayer, int player) {
     if(currentPlayer != 1 && currentPlayer != 2) throw std::invalid_argument("Invalid Current Player.");
     if(player != 1 && player != 2) throw std::invalid_argument("Invalid player.");
     return currentPlayer == player;
+}
+
+int getCaptureRow(int player) {
+    if(player == 1) return 1;
+    if(player == 2) return 2;
+    throw std::invalid_argument("Invalid Player");
 }

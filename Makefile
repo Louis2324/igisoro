@@ -8,11 +8,13 @@ TARGET = igisoro.exe
 SRC = src/main.cpp \
       src/board.cpp \
       src/player.cpp \
-      src/movement.cpp
+      src/movement.cpp \
+      src/capture.cpp
 
 HEADERS = include/board.h \
           include/player.h \
-          include/movement.h
+          include/movement.h \
+          include/capture.h
 
 all: $(TARGET)
 

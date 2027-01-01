@@ -8,3 +8,4 @@ bool isPlayer2Row(int row);
 bool ownsPosition(int player, Pos selected);
 int getNextPlayer(int currentPlayer);
 bool isPlayersTurn(int currentPlayer, int player);
+int getCaptureRow(int player);
