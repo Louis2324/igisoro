@@ -1,5 +1,7 @@
 #include "player.h"
 
+#include <stdexcept>
+
 // Player 1 owns rows 0 and 1
 bool isPlayer1Row(int row) {
     return row == 0 || row == 1;
@@ -21,4 +23,16 @@ bool ownsPosition(int player, Pos selected) {
     }
 
     return false;
+}
+
+int getNextPlayer(int currentPlayer) {
+    if(currentPlayer == 1) return 2;
+    if(currentPlayer == 2) return 1;
+    throw std::invalid_argument("Invalid number: must be 1 or 2");
+}
+
+bool isPlayersTurn(int currentPlayer, int player) {
+    if(currentPlayer != 1 && currentPlayer != 2) throw std::invalid_argument("Invalid Current Player.");
+    if(player != 1 && player != 2) throw std::invalid_argument("Invalid player.");
+    return currentPlayer == player;
 }
